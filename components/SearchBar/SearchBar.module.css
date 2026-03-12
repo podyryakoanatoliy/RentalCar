@@ -1,0 +1,102 @@
+.searchForm {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 40px;
+  margin-bottom: 50px;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.label {
+  font-family: var(--font-manrope), sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.29;
+  color: #8a8a89;
+}
+
+/* Базові стилі для всіх полів вводу */
+.selectBrand,
+.selectPrice,
+.inputLeft,
+.inputRight {
+  font-family: var(--font-manrope), sans-serif;
+  background-color: #f7f7fb;
+  border: none;
+  outline: none;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.11;
+  color: #121417;
+  padding: 14px 18px;
+  cursor: pointer;
+}
+
+.selectBrand {
+  width: 224px;
+  border-radius: 14px;
+}
+
+.selectPrice {
+  width: 125px;
+  border-radius: 14px;
+}
+
+/* Контейнер для пробігу (склеєні інпути) */
+.mileageInputs {
+  display: flex;
+}
+
+.inputLeft {
+  width: 160px;
+  border-radius: 14px 0 0 14px;
+  border-right: 1px solid rgba(138, 138, 137, 0.2); /* Тонка лінія розділювач */
+}
+
+.inputRight {
+  width: 160px;
+  border-radius: 0 14px 14px 0;
+}
+
+/* Стилізація плейсхолдерів для From/To */
+.inputLeft::placeholder,
+.inputRight::placeholder {
+  color: #121417;
+}
+
+/* Кнопка пошуку */
+.searchBtn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 14px 44px;
+  height: 48px;
+  background-color: #3470ff;
+  border-radius: 12px;
+  border: none;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.43;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.searchBtn:hover {
+  background-color: #0b44cd;
+}
+
+/* Прибираємо стрілочки у input type="number" */
+.inputLeft::-webkit-outer-spin-button,
+.inputLeft::-webkit-inner-spin-button,
+.inputRight::-webkit-outer-spin-button,
+.inputRight::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}

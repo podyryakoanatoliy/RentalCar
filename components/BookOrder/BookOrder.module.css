@@ -1,0 +1,136 @@
+.formBox {
+  width: 100%;
+}
+
+.formTitle {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #121417;
+  margin-bottom: 8px;
+}
+
+.formSubtitle {
+  font-size: 16px;
+  line-height: 1.5;
+  color: rgba(18, 20, 23, 0.5);
+  margin-bottom: 24px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 640px;
+  height: 488px;
+}
+
+.fieldWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.input,
+.textarea {
+  width: 100%;
+  padding: 14px 18px;
+  background-color: #f7f7fb;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  line-height: 1.25;
+  color: #121417;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.input::placeholder,
+.textarea::placeholder {
+  color: rgba(18, 20, 23, 0.5);
+}
+
+.input:focus,
+.textarea:focus {
+  background-color: #f2f2f7;
+}
+
+.textarea {
+  height: 114px;
+  resize: none;
+}
+
+.error {
+  color: #ef4444;
+  font-size: 12px;
+  margin-left: 4px;
+}
+
+.submitBtn {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 160px;
+  height: 48px;
+  background-color: #3470ff;
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.submitBtn:hover {
+  background-color: #0b44cd;
+}
+
+.submitBtn:disabled {
+  background-color: #a2a2a2;
+  cursor: not-allowed;
+}
+
+.input[type='date'] {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.customCalendar {
+  font-family: inherit;
+  border-radius: 12px !important;
+  border: 1px solid rgba(52, 112, 255, 0.2) !important;
+  box-shadow: 0px 4px 36px rgba(0, 0, 0, 0.08);
+  padding: 10px;
+}
+
+/* Стилізація хедера (лютий 2024) */
+:global(.react-datepicker__header) {
+  background-color: white !important;
+  border-bottom: none !important;
+}
+
+/* Вибраний день (синій круг як на макеті) */
+:global(.react-datepicker__day--selected) {
+  background-color: #3470ff !important;
+  border-radius: 50% !important;
+  color: white !important;
+}
+
+/* Сьогоднішній день */
+:global(.react-datepicker__day--today) {
+  color: #3470ff !important;
+  font-weight: bold;
+}
+
+/* Дні з інших місяців (сірі як на макеті) */
+:global(.react-datepicker__day--outside-month) {
+  color: rgba(18, 20, 23, 0.2) !important;
+}
+
+/* Заборонені дати (минулі) */
+:global(.react-datepicker__day--disabled) {
+  color: rgba(18, 20, 23, 0.1) !important;
+  cursor: not-allowed;
+}

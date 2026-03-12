@@ -1,0 +1,22 @@
+.navigation {
+  display: flex;
+  gap: 32px;
+}
+
+.link {
+  font-family: Manrope;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #101828;
+}
+
+.link.active {
+  color: #3470ff;
+}
+.link:hover {
+  color: #3470ff;
+}

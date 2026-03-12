@@ -1,0 +1,82 @@
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh; /* Займає всю висоту екрана */
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-color: #000; /* Фолбек поки вантажиться фото */
+}
+
+.bgImage {
+  object-fit: cover;
+  z-index: 0;
+}
+
+/* Затемнення фото для контрасту тексту */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+.container {
+  position: relative;
+  z-index: 2;
+  max-width: 1184px;
+  width: 783px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 60px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #ffffff;
+  margin-bottom: 16px;
+}
+
+.subtitle {
+  font-size: 20px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 40px;
+}
+
+.button {
+  display: inline-block;
+  background-color: #3470ff;
+  color: #ffffff;
+  padding: 14px 44px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.button:hover {
+  background-color: #0b44cd;
+}
+
+/* Адаптивність для мобілок */
+@media (max-width: 768px) {
+  .title {
+    font-size: 36px;
+  }
+  .subtitle {
+    font-size: 16px;
+  }
+}

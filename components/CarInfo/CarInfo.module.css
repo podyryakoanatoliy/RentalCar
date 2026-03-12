@@ -1,0 +1,120 @@
+.rightColumn {
+  flex: 1;
+  color: #121417;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.conditions {
+  margin-top: 68px;
+}
+.specifications {
+  margin-top: 110px;
+}
+.location {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 14px;
+  color: #121417;
+  margin-bottom: 8px;
+}
+
+.locationIcon {
+  width: 16px;
+  height: 16px;
+  stroke: #121417;
+  fill: none;
+}
+
+.price {
+  font-size: 24px;
+  color: #3470ff;
+  font-weight: 600;
+  margin: 16px 0 32px 0;
+}
+
+.description {
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+.section {
+  margin-top: 24px;
+}
+
+.idLabel {
+  font-family: Manrope;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0%;
+  color: #6c717b;
+}
+
+.sectionTitle {
+  font-family: Manrope;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 20px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  margin-bottom: 20px;
+}
+
+.conditionsList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+}
+
+.listRowItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.Icon {
+  width: 16px;
+  height: 16px;
+}
+
+.specsGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.specItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(18, 20, 23, 0.05);
+}
+
+.specLabel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.specIcon {
+  width: 16px;
+  height: 16px;
+}
+
+.specValue {
+  font-weight: 500;
+}
