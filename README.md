@@ -6,7 +6,7 @@
 
 ## 🚀 Жива демо-версія
 
-Переглянути проєкт: [Посиланння]
+Переглянути проєкт: [https://rental-car-two-xi.vercel.app/]
 
 ---
 
@@ -41,7 +41,7 @@
 1.  **Клонуйте репозиторій:**
 
     ```bash
-    git clone [https://github.com/podyryakoanatoliy/RentalCar.git](https://github.com/podyryakoanatoliy/RentalCar.git)
+    git clone [https://github.com/podyryakoanatoliy/RentalCar.git]
     cd https://github.com/podyryakoanatoliy/RentalCar.git
     ```
 
@@ -55,7 +55,7 @@
     URL вашого API:
 
     ```env
-      NEXT_PUBLIC_API_BASE_URL=[https://car-rental-api.goit.global](https://car-rental-api.goit.global)
+      NEXT_PUBLIC_API_BASE_URL=[https://car-rental-api.goit.global]
     ```
 
 4.  **Запустіть сервер для розробки:**
